@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>الفادى والبتول | مجوهرات ذهب</title>
+    </head>
+    <body>
+
+<header class="products-hero">
+    <h1>مجموعات الفادي والبتول</h1>
+    <p>اكتشف قطعًا استثنائية صُممت لتدوم</p>
+</header>
+
+<section class="products-toolbar">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="ابحث عن قطعة...">
+
+    <select id="categoryFilter">
+
+        <option value="all">
+            جميع المجموعات
+        </option>
+
+        <option value="rings">
+            خواتم
+        </option>
+
+        <option value="necklaces">
+            سلاسل
+        </option>
+
+        <option value="bracelets">
+            أساور
+        </option>
+
+        <option value="sets">
+            أطقم
+        </option>
+
+    </select>
+
+</section>
+
+<section class="magazine-layout">
+
+   
+
+</section>
+
+    <div
+class="luxury-card large"
+data-category="rings">
+
+
+    <button
+    class="wishlist-btn">
+
+        ❤
+
+    </button>
+       
+    <img
+    src="images/rings/FB_IMG_1780835748089.jpg">
+
+    <div class="card-overlay">
+
+        <h3>
+            خاتم ملكي
+        </h3>
+
+        <p>
+            
+        </p>
+
+        
+        </a>
+       <button class="wishlist-btn"
+onclick="addToWishlist('خاتم ملكي','12500','images/rings/FB_IMG_1780835748089.jpg')">
+❤
+       </button>
+    </div> <br><br>
+
+    </div>
+    <div
+class="luxury-card large"
+data-category="bracelets">
+
+
+    <button
+    class="wishlist-btn">
+
+        ❤
+
+    </button>
+       
+    <img
+    src="images/bracelets/FB_IMG_1780835267804.jpg">
+
+    <div class="card-overlay">
+
+        <h3>
+           سلسلة فاخرة
+        </h3>
+
+        <p>
+            
+        </p>
+
+        
+       <button class="wishlist-btn"
+onclick="addToWishlist('*اسورة فاخرة','15000','images/bracelets/FB_IMG_1780835267804.jpg')">
+
+❤
+       </button>
+    </div>
+
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+
+<script src="firebase.js"></script>
+<script src="js/products.js"></script>
+
+    </body>

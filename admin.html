@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+<h1>لوحة إضافة المنتجات</h1>
+
+<input type="text" id="name" placeholder="اسم المنتج">
+
+<select id="category">
+<option value="rings">خواتم</option>
+<option value="bracelets">أسورة</option>
+<option value="necklaces">سلاسل</option>
+</select>
+
+<input type="number" id="price" placeholder="السعر">
+
+<input type="file" id="image">
+
+<button onclick="uploadProduct()">إضافة المنتج</button>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage.js"></script>
+
+<script src="firebase.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
